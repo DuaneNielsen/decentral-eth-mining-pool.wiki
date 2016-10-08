@@ -21,11 +21,13 @@ The pool will consist of
 The pool contract will have the following functions
 
 * submitShare (header, nonce) - creates a record of a share submitted by a miner, does not fully validate the share.  The header [coinbase address](https://github.com/ethereum/wiki/wiki/Block-Protocol-2.0) must be set to the Pool Contracts address. May perform a check of the [intermediate nonce](https://github.com/ethereum/wiki/wiki/Ethash)
-* challengeShare (shareID) stake - challenges the validity of a submitted share, does not validate the share.  A stake equal to the validation gas cost + validation incentive must be provided.
-* validateShare (shareID) - performs a light client validation of the share, if the share is valid, the stake is won by the function caller (not necessarily the share owner)
-* distribute() - distr
+* challengeShare (shareID) stake - challenges the validity of a submitted share, does not validate the share.  A challenge stake equal to the VALIDATION_GAS_COST + VALIDATION_INCENTIVE must be provided.  Challenges are considered answerable for VALIDATION_WINDOW_BLOCK_LIMIT.
+* validateShare (shareID) - performs a light client validation of the share, if the share is valid, the stake is won by the function caller (not necessarily the share owner) and the share is marked valid.  No further challenges can be posted to this share.
+* distribute() - Checks outstanding challenges.  Challenges that have not been validated after VALIDATION_WINDOW_BLOCK_LIMIT are considered correct challenges.  All shares submitted by an account that has a correct challenge against it are considered invalid.  Shares submitted for greater than VALIDATION_WINDOW_BLOCK_LIMIT with no challenge are considered valid.  Shares submitted less than or equal to the VALIDATION_WINDOWS_BLOCK_LIMIT are not considered valid yet.  Then distributes block rewards according to pool rules.   
 
 ## Game Theory and Attacks
+
+## Feasibility
 
 ## References
 
