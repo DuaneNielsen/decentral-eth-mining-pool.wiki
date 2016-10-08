@@ -41,11 +41,11 @@ Miners that participate in the network, must validate other miners submitted sha
 
 ## Game Theory and Attacks
 
-| Scenarios                    | Valid Share           | Invalid Share  |
-| -------------                |:-------------:        | :------------  |
-| Do Not Challenge             | Share is paid         | Share is paid  |
-| Challenge - Do No Validate   | Submitter is punished | Submitter is punished |
-| Challenge - Validate         | Challenger is punished| Validator is punished    |
+| Scenarios                    | Valid Share            | Invalid Share  |
+| -------------                | -------------          | ------------  |
+| Do Not Challenge             | Share is paid          | Share is paid  |
+| Challenge - Do Not Validate  | Submitter is punished  | Submitter is punished |
+| Challenge - Validate         | Challenger is punished | Validator is punished    |
 
 
 When an invalid share is submitted, a miner may perform cost-benefit analysis before challenging the share.  The cost is the cost of deploying capital for VALIDATION_WINDOW_BLOCK_LIMIT, the benefit is 
