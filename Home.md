@@ -33,7 +33,7 @@ Mining clients perform the following functions
 
 Mining proceeds as usual, but the miner must mine with the [coinbase address](https://github.com/ethereum/wiki/wiki/Block-Protocol-2.0) set to the Pool Contract address.
 
-Shares are headers and nonces that are valid for a lower difficulty target than that required to win the block reward.
+Shares are (header, nonce) tuples that are valid for a lower difficulty target than that required to win the block reward.
 
 #### Share Validation
 
@@ -41,6 +41,11 @@ Miners that participate in the network, must validate other miners submitted sha
 
 ## Game Theory and Attacks
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
 
 When an invalid share is submitted, a miner may perform cost-benefit analysis before challenging the share.  The cost is the cost of deploying capital for VALIDATION_WINDOW_BLOCK_LIMIT, the benefit is 
