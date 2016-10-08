@@ -31,7 +31,7 @@ Mining clients perform the following functions
 
 #### Mining and Shares
 
-Mining proceeds as usual, but the miner must mine with the [coinbase address](https://github.com/ethereum/wiki/wiki/Block-Protocol-2.0) set to the Pool Contract address.
+Mining proceeds as usual, but the miner must mine with the [coinbase address](https://github.com/ethereum/wiki/wiki/Block-Protocol-2.0) set to the Pool Contract address.  When a miner mines a block, he submits it to the network as usual for solo mining.
 
 Shares are (header, nonce) tuples that are valid for a lower difficulty target than that required to win the block reward.
 
