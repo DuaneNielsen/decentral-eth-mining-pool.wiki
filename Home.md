@@ -11,13 +11,20 @@ This is a proposal on how to build a decentralized etherium mining pool.  One co
 
 The pool will consist of
 
-* PoolContract - an etherium smart contract
+* Pool Contract - an etherium smart contract
 * Clients - mining clients run on users machine
 
 ## Design
 
+### Pool Contract
+
+The pool contract will have the following functions
+
+* submitShare (header, nonce) - creates a record of a share submitted by a miner, does not fully validate the share.  It may perform a check of the [intermediate nonce](https://github.com/ethereum/wiki/wiki/Ethash)
+
 ## Attacks
 
+## References
 
-
+https://github.com/ethereum/wiki/wiki/Ethash
 
