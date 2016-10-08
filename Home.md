@@ -41,12 +41,15 @@ Miners that participate in the network, must validate other miners submitted sha
 
 ## Game Theory and Attacks
 
+The algorithms outlined in the design setup the following scenarios for pool participants.
+
 | Scenarios                    | Valid Share            | Invalid Share  |
 | -------------                | -------------          | ------------  |
-| Do Not Challenge             | Share is paid          | Share is paid, pool is punished  |
-| Challenge - Do Not Validate  | Submitter is punished  | Submitter is punished |
+| Do Not Challenge             | **Share is paid**      | Share is paid, pool is punished  |
+| Challenge - Do Not Validate  | Submitter is punished  | **Submitter is punished** |
 | Challenge - Validate         | Challenger is punished | Validator is punished    |
 
+The idea is to create incentives that avoid the Challenge - Validate scenario, as this scenario requires light client validation, which will be extremely expensive in terms of gas cost.
 
 When an invalid share is submitted, a miner may perform cost-benefit analysis before challenging the share.  The cost is the cost of deploying capital for VALIDATION_WINDOW_BLOCK_LIMIT, the benefit is 
 
