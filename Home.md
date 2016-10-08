@@ -29,5 +29,5 @@ The pool contract will have the following functions
 
 ## References
 
-https://github.com/ethereum/wiki/wiki/Ethash
-https://github.com/ethereum/wiki/wiki/Block-Protocol-2.0
+* https://github.com/ethereum/wiki/wiki/Ethash
+* https://github.com/ethereum/wiki/wiki/Block-Protocol-2.0
