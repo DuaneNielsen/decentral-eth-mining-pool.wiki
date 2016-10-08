@@ -43,7 +43,7 @@ Miners that participate in the network, must validate other miners submitted sha
 
 | Scenarios                    | Valid Share            | Invalid Share  |
 | -------------                | -------------          | ------------  |
-| Do Not Challenge             | Share is paid          | Share is paid  |
+| Do Not Challenge             | Share is paid          | Share is paid, pool is punished  |
 | Challenge - Do Not Validate  | Submitter is punished  | Submitter is punished |
 | Challenge - Validate         | Challenger is punished | Validator is punished    |
 
