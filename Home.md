@@ -37,9 +37,13 @@ Shares are headers and nonces that are valid for a lower difficulty target than 
 
 #### Share Validation
 
-Miners 
+Miners that participate in the network, must validate other miners submitted shares off-chain.  The exact strategy need not be specified, as there is obviously incentive for miners to ensure pool participants do not cheat.
 
 ## Game Theory and Attacks
+
+
+
+When an invalid share is submitted, a miner may perform cost-benefit analysis before challenging the share.  The cost is the cost of deploying capital for VALIDATION_WINDOW_BLOCK_LIMIT, the benefit is 
 
 ### Front running
 
@@ -49,5 +53,5 @@ No analysis on front running yet.  Please feel free to contribute thoughts on th
 
 ## References
 
-* https://github.com/ethereum/wiki/wiki/Ethash
-* https://github.com/ethereum/wiki/wiki/Block-Protocol-2.0
+* <https://github.com/ethereum/wiki/wiki/Ethash>
+* <https://github.com/ethereum/wiki/wiki/Block-Protocol-2.0>
