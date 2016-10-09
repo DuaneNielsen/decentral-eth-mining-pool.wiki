@@ -43,12 +43,9 @@ Miners that participate in the network, must validate other miners submitted sha
 
 ###Personas
 
-Let Marvin be an honest miner.
-
-Let Alfred by a malicious miner, submitting invalid shares.
-
-Let Chiara be a honest validator.
-
+Let Marvin be an honest miner.  
+Let Alfred by a malicious miner, submitting invalid shares.  
+Let Chiara be a honest validator.  
 Let John be a malicious validator, using's challenges to block valid shares.
 
 The algorithms outlined in the design setup the following scenarios for pool participants.
