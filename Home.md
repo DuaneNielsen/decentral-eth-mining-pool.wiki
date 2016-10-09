@@ -77,7 +77,7 @@ It is cheap to challenge invalid shares, but extremely expensive to challenge va
 
 It is somewhat profitable to validate a challenged share that is valid, but extremely expensive, and completely non-productive, to run validation on an invalid share.
 
-The overall effect is that invalid shares can be removed from the pool, without the need to run a light client validation.  Chiara simply reserves the gas required to run the validation, if the share is invalid, there is no upside to validate it.
+The overall effect is that invalid shares can be removed from the pool, without the need to run a light client validation on the Ethereum Virtual Machine.  Chiara simply reserves the gas required to run the validation, if the share is invalid, there is no upside to any party to actually validate it.
 
 ####Cost-benefit of challenging invalid shares
 
