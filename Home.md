@@ -54,15 +54,16 @@ The algorithms outlined in the design setup the following scenarios for pool par
 | Scenarios                    | Valid Share            | Invalid Share  |
 | -------------                | -------------          | ------------  |
 | Do Not Challenge             | **Marvin is paid**     | Alfred is paid, Marvin is punished  |
-| Challenge - Do Not Validate  | Marvin is punished     | **Alfred is punished** |
-| Challenge - Validate         | Marvin is punished     | Validator is punished    |
+| Challenge - Do Not Validate  | John incurs Challenge cost.  Marvin is punished     | ** Chiara incurs Challenge cost, Alfred is punished** |
+| Challenge - Validate         | John loses Challenge Stake     | Validator loses gas cost of validation  |
 
 The idea is to create incentives that avoid the Challenge - Validate scenario, as this scenario requires light client validation, which will be extremely expensive in terms of gas cost.
 
 ####Invalid shares
 
 When an invalid share is submitted, Miners should discover this by running the validation locally.  A miner may perform cost-benefit analysis before challenging the share.  
-* Cost is the cost of deploying VALIDATION_GAS_COST + VALIDATION_INCENTIVE capital for VALIDATION_WINDOW_BLOCK_LIMIT + the gas costs of the challenge transaction itself.
+* Challenge stake = VALIDATION_GAS_COST + VALIDATION_INCENTIVE
+* Challenge cost is the cost of deploying VALIDATION_GAS_COST + VALIDATION_INCENTIVE capital for VALIDATION_WINDOW_BLOCK_LIMIT + the gas costs of the challenge transaction itself.
 * Benefit is the value of all shares submitted by the 
 
 ### Front running
