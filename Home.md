@@ -31,6 +31,7 @@ A single challenge token entitles the user to make unlimited challenges, as long
 Challenges the validity of a submitted share, does not validate the share.
 Challenges are considered answerable for VALIDATION_WINDOW_BLOCK_LIMIT.
 The caller must hold at least one Challenge Token.
+Multiple challengers are allowed on to challenge a single share.
 ####validateShare (shareID)
 Performs a light client validation of the share on a share that has been challenged, if the share is valid, the stake is won by the function caller (not necessarily the share owner), the challengers staking token is deleted and the share is marked valid.  No further challenges can be posted to this share.
 ####distribute()
@@ -84,9 +85,13 @@ When an invalid share is submitted, Miners should discover this by running the v
 * Challenge cost is the cost of deploying VALIDATION_GAS_COST + VALIDATION_INCENTIVE capital for VALIDATION_WINDOW_BLOCK_LIMIT + the gas costs of the challenge transaction itself.
 * Challenge Benefit = the value of all shares submitted Alfred * (total value of pool * % of pool owed to Chiara)
 
-### Sybil attack
+### Sybil attacks
 
 In this attack, the attacker Sienna, creates hundreds of accounts, and submits invalid shares for all of them.  The idea of the attack, is simply to tie up the capital of the validators.
+
+This attack is thwarted by the use of the challenge staking token to decrease the validators capital requirement.
+
+Unfortunately, the challenge staking token also decreases the capital requirement for John to make malicious challenges.  In order to counter this, a single incorrect challenge is all that is required to remove John's staking token.  For this reason, multiple challenges from different parties per share are allowed.
 
 ### Front running
 
