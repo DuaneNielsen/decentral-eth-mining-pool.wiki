@@ -47,7 +47,6 @@ Let Marvin be an honest miner.
 Let Alfred by a malicious miner, submitting invalid shares.
 Let Chiara be a honest validator.
 Let John be a malicious validator, using's challenges to block valid shares.
-Let Inara be an honest miner, that has no ethereum to run validateShare
 
 The algorithms outlined in the design setup the following scenarios for pool participants.
 
@@ -58,6 +57,10 @@ The algorithms outlined in the design setup the following scenarios for pool par
 | Challenge - Validate         | John loses Challenge Stake     | Validator loses gas cost of validation  |
 
 The idea is to create incentives that avoid the Challenge - Validate scenario, as this scenario requires light client validation, which will be extremely expensive in terms of gas cost.
+
+The overall effect is, it is cheap to challenge invalid shares, but extremely expensive to challenge valid shares.
+
+It is somewhat profitable to validate a challenged share that is valid, but extremely expensive, and completely non-productive, to run validation on an invalid share.
 
 ####Invalid shares
 
