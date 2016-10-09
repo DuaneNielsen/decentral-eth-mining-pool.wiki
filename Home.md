@@ -92,7 +92,9 @@ In this attack, the attacker Sienna, creates hundreds of accounts, and submits i
 
 This attack is thwarted by the use of the challenge staking token to decrease the validators capital requirement.
 
-Unfortunately, the challenge staking token also decreases the capital requirement for John to make malicious challenges.  In order to counter this, a single incorrect challenge is all that is required to remove John's staking token.  For this reason, multiple challenges from different parties per share are allowed.
+Unfortunately, the challenge staking token also decreases the capital requirement for John to make malicious challenges.  In order to counter this, a single incorrect challenge is all that is required to remove John's staking token.  
+
+Multiple challenges from different parties per share are allowed.
 
 ### Front running
 
