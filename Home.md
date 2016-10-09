@@ -55,7 +55,7 @@ The algorithms outlined in the design setup the following scenarios for pool par
 
 | Scenarios                    | Valid Share            | Invalid Share  |
 | -------------                | -------------          | ------------  |
-| Do Not Challenge             | **Marvin is paid**     | Alfred is paid for invalid shares, Marvin's split is reduced  |
+| Do Not Challenge             | **Marvin is paid**     | Alfred is paid for invalid shares, Marvin and Chiara's splits are reduced  |
 | Challenge - Do Not Validate  | John incurs Challenge cost.  Marvin is punished     | **Chiara incurs Challenge cost, all Alfred's shares are invalidated** |
 | Challenge - Validate         | John loses Challenge Stake, Chiara gains VALIDATION_INCENTIVE     | Alfred loses gas cost of validation and all shares, Chiara incurs challenge cost  |
 
