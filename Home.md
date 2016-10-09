@@ -54,7 +54,7 @@ Shares are (header, nonce) tuples that are valid for a lower difficulty target t
 
 #### Share Validation
 
-Miners that participate in the network, must validate other miners submitted shares off-chain.  The exact strategy need not be specified, as there is obviously incentive for miners to ensure pool participants do not cheat.
+Miners that participate in the network, must validate other miners submitted shares as part of their mining process.  The exact strategy need not be specified, as there is obviously incentive for miners to ensure pool participants do not cheat.
 
 ## Game Theory and Attacks
 
