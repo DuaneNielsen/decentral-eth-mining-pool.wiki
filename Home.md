@@ -54,7 +54,7 @@ The algorithms outlined in the design setup the following scenarios for pool par
 | -------------                | -------------          | ------------  |
 | Do Not Challenge             | **Marvin is paid**     | Alfred is paid for invalid shares, Marvin's split is reduced  |
 | Challenge - Do Not Validate  | John incurs Challenge cost.  Marvin is punished     | **Chiara incurs Challenge cost, all Alfred's shares are invalidated** |
-| Challenge - Validate         | John loses Challenge Stake     | Alfred loses gas cost of validation  |
+| Challenge - Validate         | John loses Challenge Stake     | Alfred loses gas cost of validation and all shares, Chiara incurs challenge cost  |
 
 The idea is to create incentives that avoid the Challenge - Validate scenario, as this scenario requires light client validation, which will be extremely expensive in terms of gas cost.
 
