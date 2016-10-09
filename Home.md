@@ -41,17 +41,29 @@ Miners that participate in the network, must validate other miners submitted sha
 
 ## Game Theory and Attacks
 
+###Personas
+
+Let Marvin be an honest miner.
+Let Alfred by a malicious miner, submitting invalid shares.
+Let Chiara be a honest validator.
+Let John be a malicious validator, using's challenges to block valid shares.
+Let Inara be an honest miner, that has no ethereum to run validateShare
+
 The algorithms outlined in the design setup the following scenarios for pool participants.
 
 | Scenarios                    | Valid Share            | Invalid Share  |
 | -------------                | -------------          | ------------  |
-| Do Not Challenge             | **Share is paid**      | Share is paid, pool is punished  |
-| Challenge - Do Not Validate  | Submitter is punished  | **Submitter is punished** |
-| Challenge - Validate         | Challenger is punished | Validator is punished    |
+| Do Not Challenge             | **Marvin is paid**     | Alfred is paid, Marvin is punished  |
+| Challenge - Do Not Validate  | Marvin is punished     | **Alfred is punished** |
+| Challenge - Validate         | Marvin is punished     | Validator is punished    |
 
 The idea is to create incentives that avoid the Challenge - Validate scenario, as this scenario requires light client validation, which will be extremely expensive in terms of gas cost.
 
-When an invalid share is submitted, a miner may perform cost-benefit analysis before challenging the share.  The cost is the cost of deploying capital for VALIDATION_WINDOW_BLOCK_LIMIT, the benefit is 
+####Invalid shares
+
+When an invalid share is submitted, Miners should discover this by running the validation locally.  A miner may perform cost-benefit analysis before challenging the share.  
+* Cost is the cost of deploying VALIDATION_GAS_COST + VALIDATION_INCENTIVE capital for VALIDATION_WINDOW_BLOCK_LIMIT + the gas costs of the challenge transaction itself.
+* Benefit is the value of all shares submitted by the 
 
 ### Front running
 
