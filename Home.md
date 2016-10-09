@@ -96,7 +96,7 @@ Unfortunately, the challenge staking token also decreases the capital requiremen
 
 Multiple challenges from different parties per share are allowed.
 
-An alternative would be to require Sienna to register and place a deposit to start mining.  However this is not desirable, as it would create a barrier to entry into the pool.  In the future, this might be a solution if registered mining clients can act as "pool proxies" for newcomers.  A pool proxy would validate and submit shares on behalf of newcomers, effectively "buying" the newcomers shares at a discount, and forwarding them on to the pool for a profit.  Once a newcomer has sold enough discount shares, they can earn a deposit token.
+An alternative would be to require Sienna to register and place a deposit to start mining.  However this is not desirable, as it would create a barrier to entry into the pool.  In the future, this might be a solution if registered mining clients can act as "pool proxies" for newcomers.  A pool proxy would validate and submit shares on behalf of newcomers, effectively "buying" the newcomers shares at a discount, and forwarding them on to the pool for a profit.  Once a newcomer has sold enough discounted shares, they can earn a deposit token.
 
 ### Front running
 
