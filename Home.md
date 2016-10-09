@@ -51,8 +51,6 @@ Miners that participate in the network, must validate other miners submitted sha
 
 ## Game Theory and Attacks
 
-###Personas
-
 Let Marvin be an honest miner.  
 Let Alfred by a malicious miner, submitting invalid shares.  
 Let Chiara be a honest validator.  
@@ -81,11 +79,20 @@ When an invalid share is submitted, Miners should discover this by running the v
 * Challenge cost is the cost of deploying VALIDATION_GAS_COST + VALIDATION_INCENTIVE capital for VALIDATION_WINDOW_BLOCK_LIMIT + the gas costs of the challenge transaction itself.
 * Challenge Benefit = the value of all shares submitted Alfred * (total value of pool * % of pool owed to Chiara)
 
+### Sybil attack
+
+In this attack, the attacker Sienna, creates hundreds of accounts, and submits invalid shares for all of them.  The idea of the attack, is simply to tie up the capital of the validators.
+
 ### Front running
 
 No analysis on front running yet.  Please feel free to contribute thoughts on this.
 
 ## Feasibility
+
+There are a number of questions the need to be evaluated in a proof of concept to determine if the above proposal is feasible.
+
+1. Can a [light client validation]<https://github.com/ethereum/wiki/wiki/Ethash> be run on an ethereum smart contract?  If so, what is the gas cost.
+2. 
 
 ## References
 
