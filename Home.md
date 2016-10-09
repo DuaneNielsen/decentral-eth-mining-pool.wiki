@@ -25,17 +25,17 @@ Creates a record of a share submitted by a miner, does not fully validate the sh
 May perform a check of the [intermediate nonce](https://github.com/ethereum/wiki/wiki/Ethash)
 ####registerChallengerStake() stake  
 Returns a challenge staking token
-A challenge stake equal to the VALIDATION_GAS_COST + VALIDATION_INCENTIVE must be provided. 
+A stake equal to the VALIDATION_GAS_COST + VALIDATION_INCENTIVE must be provided. 
 A single challenge token entitles the user to make unlimited challenges, as long as it's held. 
 ####challengeShare (shareID)
 Challenges the validity of a submitted share, does not validate the share.
 Challenges are considered answerable for VALIDATION_WINDOW_BLOCK_LIMIT.
 The caller must hold at least one Challenge Token.
 ####validateShare (shareID)
-Performs a light client validation of the share on a share that has been challenged, if the share is valid, the stake is won by the function caller (not necessarily the share owner) and the share is marked valid.  No further challenges can be posted to this share.
+Performs a light client validation of the share on a share that has been challenged, if the share is valid, the stake is won by the function caller (not necessarily the share owner), the challengers staking token is deleted and the share is marked valid.  No further challenges can be posted to this share.
 ####distribute()
-Checks outstanding challenges.  Challenges that have not been validated after VALIDATION_WINDOW_BLOCK_LIMIT are considered correct challenges and stakes are returned.  
-All shares submitted by an account that has a correct challenge against it are considered invalid.  
+Checks outstanding challenges.  Challenges that have not been validated after VALIDATION_WINDOW_BLOCK_LIMIT, and are backed by staking tokens are considered correct challenges and stakes are returned.  
+All shares submitted by an account that has a correct challenge against it are considered invalid.
 Shares submitted for greater than VALIDATION_WINDOW_BLOCK_LIMIT with no challenge are considered valid.  Shares submitted less than or equal to the VALIDATION_WINDOWS_BLOCK_LIMIT are not considered valid yet.  
 Then distributes block rewards according to pool rules, based upon valid shares.  
 May return a fee to the caller to compensate for the gas cost of running the distribute function.
