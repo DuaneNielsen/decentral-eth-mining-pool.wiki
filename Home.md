@@ -74,7 +74,7 @@ It is somewhat profitable to validate a challenged share that is valid, but extr
 
 The overall effect is that invalid shares can be removed from the pool, without the need to run a light client validation.  Chiara simply reserves the gas required to run the validation, if the share is invalid, there is no upside to validate it.
 
-####Invalid shares
+####Cost-benefit of challenging shares
 
 When an invalid share is submitted, Miners should discover this by running the validation locally.  A miner may perform cost-benefit analysis before challenging the share.  
 * Challenge stake = VALIDATION_GAS_COST + VALIDATION_INCENTIVE
