@@ -64,7 +64,7 @@ The idea is to create incentives that avoid the Challenge - Validate scenario, a
 When an invalid share is submitted, Miners should discover this by running the validation locally.  A miner may perform cost-benefit analysis before challenging the share.  
 * Challenge stake = VALIDATION_GAS_COST + VALIDATION_INCENTIVE
 * Challenge cost is the cost of deploying VALIDATION_GAS_COST + VALIDATION_INCENTIVE capital for VALIDATION_WINDOW_BLOCK_LIMIT + the gas costs of the challenge transaction itself.
-* Benefit is the value of all shares submitted by the 
+* Challenge Benefit = the value of all shares submitted Alfred * (total value of pool * % of pool owed to Chiara)
 
 ### Front running
 
