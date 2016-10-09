@@ -44,8 +44,11 @@ Miners that participate in the network, must validate other miners submitted sha
 ###Personas
 
 Let Marvin be an honest miner.
+
 Let Alfred by a malicious miner, submitting invalid shares.
+
 Let Chiara be a honest validator.
+
 Let John be a malicious validator, using's challenges to block valid shares.
 
 The algorithms outlined in the design setup the following scenarios for pool participants.
@@ -54,7 +57,7 @@ The algorithms outlined in the design setup the following scenarios for pool par
 | -------------                | -------------          | ------------  |
 | Do Not Challenge             | **Marvin is paid**     | Alfred is paid for invalid shares, Marvin's split is reduced  |
 | Challenge - Do Not Validate  | John incurs Challenge cost.  Marvin is punished     | **Chiara incurs Challenge cost, all Alfred's shares are invalidated** |
-| Challenge - Validate         | John loses Challenge Stake     | Alfred loses gas cost of validation and all shares, Chiara incurs challenge cost  |
+| Challenge - Validate         | John loses Challenge Stake, Chiara gains VALIDATION_INCENTIVE     | Alfred loses gas cost of validation and all shares, Chiara incurs challenge cost  |
 
 The idea is to create incentives that avoid the Challenge - Validate scenario, as this scenario requires light client validation, which will be extremely expensive in terms of gas cost.
 
