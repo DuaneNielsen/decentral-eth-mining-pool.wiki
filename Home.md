@@ -103,7 +103,7 @@ No analysis on front running yet.  Please feel free to contribute thoughts on th
 There are a number of questions the need to be evaluated in a proof of concept to determine if the above proposal is feasible.
 
 1. Can a [light client validation]<https://github.com/ethereum/wiki/wiki/Ethash> be run on an ethereum smart contract?  If so, what is the gas cost.
-2. 
+2. Is it possible to mine to an ethereum smart contract address.
 
 ## References
 
