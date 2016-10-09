@@ -26,7 +26,7 @@ The header [coinbase address](https://github.com/ethereum/wiki/wiki/Block-Protoc
 May perform a check of the [intermediate nonce](https://github.com/ethereum/wiki/wiki/Ethash)
 ####registerChallengerStake() stake  
 Returns a challenge staking token  
-A stake equal to the VALIDATION_GAS_COST + VALIDATION_INCENTIVE must be provided. 
+A stake equal to the VALIDATION_GAS_COST + VALIDATION_INCENTIVE must be provided.  
 A single challenge token entitles the user to make unlimited challenges, as long as it's held. 
 ####challengeShare (shareID)
 Challenges the validity of a submitted share, does not validate the share.  
